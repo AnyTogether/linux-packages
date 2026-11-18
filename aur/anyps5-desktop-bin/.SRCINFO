@@ -1,6 +1,6 @@
 pkgbase = anyps5-desktop-bin
 	pkgdesc = PS5-style launcher for AnyPS5: finds PS5 game dumps, unlocks them with the AnyPS5 engine and starts them
-	pkgver = 0.1.25
+	pkgver = 0.1.26
 	pkgrel = 1
 	url = https://github.com/AnyTogether/AnyPS5-Desktop
 	arch = x86_64
@@ -45,10 +45,10 @@ pkgbase = anyps5-desktop-bin
 	optdepends = noto-fonts-cjk: Chinese, Japanese and Korean text
 	provides = anyps5-desktop
 	conflicts = anyps5-desktop
-	noextract = anyps5-desktop-0.1.25.deb
+	noextract = anyps5-desktop-0.1.26.deb
 	options = !strip
 	options = !debug
-	source = anyps5-desktop-0.1.25.deb::https://github.com/AnyTogether/AnyPS5-Desktop/releases/download/v0.1.25/anyps5-desktop_0.1.25_amd64.deb
-	sha256sums = c589157067eea4adc9a1205674f93c161647fdf159e98466d64e33d2d424a93c
+	source = anyps5-desktop-0.1.26.deb::https://github.com/AnyTogether/AnyPS5-Desktop/releases/download/v0.1.26/anyps5-desktop_0.1.26_amd64.deb
+	sha256sums = 0065ceb2b007749a9f6bfaeda9d635b409ebdd8b830dbda03478bbfdbb760c43
 
 pkgname = anyps5-desktop-bin
