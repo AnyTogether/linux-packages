@@ -2,7 +2,7 @@
 
 pkgname=anyps5-desktop-bin
 _pkgname=anyps5-desktop
-pkgver=0.1.31
+pkgver=0.1.32
 pkgrel=1
 pkgdesc='PS5-style launcher for AnyPS5: finds PS5 game dumps, unlocks them with the AnyPS5 engine and starts them'
 arch=('x86_64')
@@ -58,7 +58,7 @@ conflicts=("$_pkgname")
 options=('!strip' '!debug')
 source=("$_pkgname-$pkgver.deb::$url/releases/download/v$pkgver/${_pkgname}_${pkgver}_amd64.deb")
 noextract=("$_pkgname-$pkgver.deb")
-sha256sums=('788c92d8f2114572af4abc534dc4f37b8032f194760f26083b165cf156820df9')
+sha256sums=('3d0ab293a4fa2f6bd9c21f29e31626688e71fad22ca48abd23a51d236af2b49a')
 
 package() {
   # The release's .deb: /opt/anyps5-desktop, /usr/bin/anyps5-desktop, the desktop entry, the
